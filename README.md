@@ -10,7 +10,7 @@
   </a>
 </h1>
 
-<img src="assets/guilyx-terminal.gif" width="40" height="40" />
+<img src="assets/guilyx-terminal.gif" width="1500" height="1500" />
 
 
 <p align="center">
