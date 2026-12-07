@@ -10,6 +10,9 @@
   </a>
 </h1>
 
+<img src="assets/guilyx-terminal.gif" width="40" height="40" />
+
+
 <p align="center">
   <a href="https://sajjadranjbaryadi.me">
     <img src="https://img.shields.io/badge/Website-sajjadranjbaryadi.me-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
